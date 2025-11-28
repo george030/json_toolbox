@@ -1,0 +1,28 @@
+/**
+ * JSON Toolbox - Dark Theme
+ * Default dark theme overrides
+ */
+
+body.dark,
+body:not(.light) {
+  --bg-body: linear-gradient(180deg, #081021 0%, #051427 100%);
+  --bg-card: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  --bg-sidebar: rgba(255, 255, 255, 0.03);
+  --bg-panel: #071124;
+  --bg-input: #071826;
+  --bg-log: #04121a;
+  --bg-diff: #02121a;
+  
+  --text-primary: #e6eef6;
+  --text-muted: #9aa4b2;
+  --text-light: #dff3ff;
+  --text-log: #bfeafc;
+  --text-code: #cfeefe;
+  
+  --border-subtle: rgba(255, 255, 255, 0.03);
+  --border-light: rgba(255, 255, 255, 0.06);
+  --border-divider: rgba(255, 255, 255, 0.1);
+  
+  --shadow-card: 0 6px 18px rgba(2, 6, 23, 0.6);
+}
+

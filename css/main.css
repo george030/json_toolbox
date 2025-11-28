@@ -1,0 +1,194 @@
+/**
+ * JSON Toolbox - Main Layout Styles
+ * Core layout, typography, and base styles
+ */
+
+@import url('./variables.css');
+
+/* === Reset & Base === */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: var(--font-primary);
+  background: var(--bg-body);
+  color: var(--text-primary);
+  font-size: var(--font-base);
+  line-height: 1.5;
+}
+
+/* === Layout Grid === */
+.container {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) 1fr var(--right-column-width);
+  gap: 14px;
+  padding: var(--spacing-xl);
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+/* === Sidebar === */
+.sidebar {
+  background: var(--bg-sidebar);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  min-height: 0;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: var(--font-size-xl);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  color: var(--text-primary);
+}
+
+.brand-icon {
+  width: 28px;
+  height: 28px;
+}
+
+/* === Menu Navigation === */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-sm);
+}
+
+.menu button {
+  background: transparent;
+  border: 0;
+  color: var(--text-muted);
+  padding: var(--spacing-md) var(--spacing-lg);
+  text-align: left;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: var(--font-size-base);
+  transition: all var(--transition-fast);
+}
+
+.menu button:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary);
+}
+
+.menu button.active {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* === Panels & Cards === */
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  min-height: 0;
+  box-shadow: var(--shadow-card);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  height: 100%;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  height: 100%;
+}
+
+/* === Headers === */
+.header {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.editor-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* === Typography Utilities === */
+.small {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+strong {
+  font-weight: 600;
+}
+
+/* === Footer === */
+.footer {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+  text-align: center;
+  padding: var(--spacing-md);
+  margin-top: auto;
+}
+
+/* === Keyboard Shortcuts === */
+kbd {
+  background: rgba(255, 255, 255, 0.04);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+/* === Responsive Design === */
+@media (max-width: 1100px) {
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    height: 100%;
+  }
+  
+  .sidebar {
+    order: 3;
+  }
+  
+  .container > .card:nth-child(2) {
+    order: 1;
+  }
+  
+  .container > .card:nth-child(3) {
+    order: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: var(--spacing-md);
+    gap: var(--spacing-md);
+  }
+  
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .controls {
+    width: 100%;
+  }
+}
+

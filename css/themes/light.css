@@ -1,0 +1,99 @@
+/**
+ * JSON Toolbox - Light Theme
+ * Light theme overrides
+ */
+
+body.light {
+  --bg-body: linear-gradient(180deg, #f0f4f8 0%, #e2e8f0 100%);
+  --bg-card: #ffffff;
+  --bg-sidebar: rgba(0, 0, 0, 0.02);
+  --bg-panel: #ffffff;
+  --bg-input: #f8fafc;
+  --bg-log: #f1f5f9;
+  --bg-diff: #f8fafc;
+  
+  --text-primary: #0f172a;
+  --text-muted: #475569;
+  --text-light: #1e293b;
+  --text-log: #334155;
+  --text-code: #1e293b;
+  
+  --color-primary: #0369a1;
+  --color-primary-hover: #0284c7;
+  --color-primary-light: rgba(3, 105, 161, 0.1);
+  
+  --border-subtle: rgba(0, 0, 0, 0.05);
+  --border-light: rgba(0, 0, 0, 0.1);
+  --border-divider: rgba(0, 0, 0, 0.15);
+  
+  --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.08);
+  
+  --log-info: #0369a1;
+  --log-warn: #b45309;
+  --log-error: #dc2626;
+}
+
+body.light .card {
+  background: var(--bg-card);
+  box-shadow: var(--shadow-card);
+}
+
+body.light textarea {
+  background: var(--bg-input);
+  color: var(--text-primary);
+  border-color: var(--border-light);
+}
+
+body.light .output,
+body.light .log-list {
+  background: var(--bg-input);
+  color: var(--text-primary);
+}
+
+body.light .btn {
+  color: white;
+}
+
+body.light .btn.ghost {
+  color: var(--text-muted);
+  border-color: var(--border-light);
+}
+
+body.light .btn.ghost:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--text-primary);
+}
+
+body.light .menu button {
+  color: var(--text-muted);
+}
+
+body.light .menu button:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--text-primary);
+}
+
+body.light .menu button.active {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+body.light .client-info-panel {
+  background: rgba(3, 105, 161, 0.08);
+  border-color: rgba(3, 105, 161, 0.2);
+}
+
+body.light .client-info-title {
+  color: var(--color-primary);
+}
+
+body.light kbd {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--text-muted);
+}
+
+body.light #diffOutput {
+  background: var(--bg-input);
+  color: var(--text-primary);
+}
+

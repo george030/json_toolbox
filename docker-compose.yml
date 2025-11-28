@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  json-toolbox:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: json-toolbox:latest
+    container_name: json-toolbox
+    ports:
+      - "8888:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 15s
+    environment:
+      - NODE_ENV=production
+
+networks:
+  default:
+    name: json-toolbox-network
+    driver: bridge

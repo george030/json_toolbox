@@ -1,0 +1,173 @@
+/**
+ * JSON Toolbox - Editor Styles
+ * Ace editor wrapper and customizations
+ */
+
+/* === Editor Container === */
+.editor-wrap {
+  height: var(--editor-height);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  position: relative;
+}
+
+@media (max-width: 1100px) {
+  .editor-wrap {
+    height: 48vh;
+  }
+}
+
+/* === Ace Editor Overrides === */
+.ace_editor {
+  font-family: var(--font-mono) !important;
+}
+
+.ace_gutter {
+  background: rgba(0, 0, 0, 0.2) !important;
+}
+
+.ace_gutter-cell {
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+}
+
+/* === Error Annotations === */
+.ace_error {
+  background: rgba(239, 68, 68, 0.15) !important;
+}
+
+.ace_warning {
+  background: rgba(234, 179, 8, 0.15) !important;
+}
+
+/* === Selection === */
+.ace_selection {
+  background: rgba(14, 165, 233, 0.3) !important;
+}
+
+/* === Active Line === */
+.ace_marker-layer .ace_active-line {
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+
+/* === Scrollbar Customization === */
+.ace_scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.ace_scrollbar::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.ace_scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+
+.ace_scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* === Minimap (if enabled) === */
+.ace_minimap {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* === Editor Status Bar === */
+.editor-status {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--spacing-md);
+}
+
+.editor-status .small {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+/* === Diff Output === */
+#diffOutput {
+  background: var(--bg-diff);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  overflow: auto;
+  height: 220px;
+  color: var(--text-log);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+}
+
+/* jsondiffpatch styling overrides */
+.jsondiffpatch-delta {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+}
+
+.jsondiffpatch-added {
+  background: rgba(34, 197, 94, 0.2) !important;
+  border-color: #22c55e !important;
+}
+
+.jsondiffpatch-deleted {
+  background: rgba(239, 68, 68, 0.2) !important;
+  border-color: #ef4444 !important;
+}
+
+.jsondiffpatch-modified {
+  background: rgba(234, 179, 8, 0.2) !important;
+  border-color: #eab308 !important;
+}
+
+/* === Tree View (for future feature) === */
+.tree-view {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+}
+
+.tree-node {
+  padding: 2px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.tree-node:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.tree-node.expanded > .tree-toggle {
+  transform: rotate(90deg);
+}
+
+.tree-toggle {
+  width: 12px;
+  height: 12px;
+  transition: transform var(--transition-fast);
+  color: var(--text-muted);
+}
+
+.tree-key {
+  color: #93c5fd;
+}
+
+.tree-value {
+  color: #fcd34d;
+}
+
+.tree-value.string { color: #86efac; }
+.tree-value.number { color: #c4b5fd; }
+.tree-value.boolean { color: #fda4af; }
+.tree-value.null { color: var(--text-muted); }
+
+.tree-type {
+  color: var(--text-muted);
+  font-size: var(--font-size-xs);
+  margin-left: var(--spacing-sm);
+}
+
