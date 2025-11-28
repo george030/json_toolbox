@@ -1,6 +1,7 @@
 /**
- * JSON Toolbox - Main Application
+ * JSON Dev ToolKit - Main Application
  * Application initialization and event binding
+ * Author: George Ignatius, DevOps Engineer
  */
 
 const App = {

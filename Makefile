@@ -1,4 +1,5 @@
-# JSON Toolbox - Docker Management
+# JSON Dev ToolKit - Docker Management
+# Author: George Ignatius, DevOps Engineer
 # Usage: make [target]
 
 .PHONY: build run stop restart logs shell clean help
@@ -81,7 +82,7 @@ push:
 
 ## Show help
 help:
-	@echo "JSON Toolbox - Docker Management"
+	@echo "JSON Dev ToolKit - Docker Management"
 	@echo ""
 	@echo "Usage: make [target]"
 	@echo ""

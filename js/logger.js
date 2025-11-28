@@ -1,6 +1,7 @@
 /**
- * JSON Toolbox - Logger Module
+ * JSON Dev ToolKit - Logger Module
  * Client-side logging with browser and IP details
+ * Author: George Ignatius, DevOps Engineer
  */
 
 const Logger = {
