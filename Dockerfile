@@ -3,9 +3,10 @@
 
 FROM node:20-alpine
 
-LABEL maintainer="JSON Toolbox"
-LABEL description="Client-side JSON editor with server-side jq execution"
+LABEL maintainer="George Ignatius <DevOps Engineer>"
+LABEL description="JSON Dev ToolKit - Client-side JSON editor with server-side jq execution"
 LABEL version="1.1.0"
+LABEL author="George Ignatius"
 
 # Install dependencies: nginx, jq, supervisor, curl
 RUN apk add --no-cache \

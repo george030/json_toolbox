@@ -1,10 +1,15 @@
-# 📋 JSON Toolbox
+# 🛠️ JSON Dev ToolKit
 
 A powerful, browser-based JSON editor, validator, and transformation tool with server-side jq query support. All processing happens locally — no data leaves your browser (except for jq queries which run on the container).
 
 ![Version](https://img.shields.io/badge/version-1.1.0-blue)
 ![Docker](https://img.shields.io/badge/docker-ready-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
+
+## 👨‍💻 Author
+
+**George Ignatius**  
+*DevOps Engineer*
 
 ## ✨ Features
 
@@ -310,5 +315,6 @@ MIT License — feel free to use, modify, and distribute.
 
 ---
 
+**Author:** George Ignatius | DevOps Engineer  
 Made with ❤️ — All processing happens in your browser!
 

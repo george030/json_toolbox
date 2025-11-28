@@ -1,6 +1,7 @@
 /**
- * JSON Toolbox - JQ Query Module
+ * JSON Dev ToolKit - JQ Query Module
  * Server-side jq execution via API
+ * Author: George Ignatius, DevOps Engineer
  */
 
 const JQ = {

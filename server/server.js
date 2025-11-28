@@ -1,6 +1,7 @@
 /**
- * JSON Toolbox - Backend Server
+ * JSON Dev ToolKit - Backend Server
  * Lightweight Express server for jq query execution
+ * Author: George Ignatius, DevOps Engineer
  */
 
 const express = require('express');
@@ -26,7 +27,7 @@ app.use((req, res, next) => {
 
 // Health check
 app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', service: 'json-toolbox-api' });
+  res.json({ status: 'ok', service: 'json-dev-toolkit-api' });
 });
 
 // jq version info
@@ -144,7 +145,7 @@ app.post('/api/jq/raw', (req, res) => {
 
 // Start server
 app.listen(PORT, '0.0.0.0', () => {
-  console.log(`JSON Toolbox API server running on port ${PORT}`);
+  console.log(`JSON Dev ToolKit API server running on port ${PORT}`);
   
   // Log jq version
   try {
